@@ -1,0 +1,9 @@
+{
+  "name": "TranslateAI",
+  "description": "An advanced multilingual translation assistant with glassmorphic design and AI-powered features.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "clipboard-read"
+  ]
+}
